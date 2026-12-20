@@ -1,0 +1,15 @@
+# Data and checkpoints
+data/
+saved_models/*.pth
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
