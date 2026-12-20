@@ -63,12 +63,6 @@ CIFAR-10 and the ResNet18 ImageNet weights download automatically on first use. 
 - `results/accuracy_comparison.png`, `results/training_curves.png`, `results/confusion_matrix.png`
 - the results section of this README (between the markers below)
 
-## Results
-
-<!-- RESULTS_START -->
-Results appear here after running `python run_all.py`.
-<!-- RESULTS_END -->
-
 ## How it works
 
 - **Baseline CNN:** three blocks of two 3x3 convolutions plus max-pooling (32 -> 64 -> 128 channels, spatial size 32 -> 16 -> 8 -> 4), followed by a 256-unit fully connected layer and a 10-way output.
